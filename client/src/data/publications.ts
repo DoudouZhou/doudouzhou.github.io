@@ -28,6 +28,30 @@ export const publications: Publication[] = [
     {
       category: "methodology",
       type: "preprint",
+      authors: "Chaoqi Wu, Zexi Cai, Hao Chen, Doudou Zhou#",
+      title: "Change-point detection with multiple similarity graphs",
+      venue: "Preprint, 2026",
+      topics: ["inference-testing", "graph-ranking"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.01723" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.01723" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
+      authors: "Mingyuan Xu*, Rundong Huang*, Doudou Zhou#, Tongyu Li#",
+      title: "Structural Analysis of Object-Valued Time Series",
+      venue: "Preprint, 2026",
+      topics: ["inference-testing", "graph-ranking"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2611.15190" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2611.15190" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
       authors: "Doudou Zhou#, Jiahui Xie, Yue Liu",
       title: "Optimal Labelling Designs for Sequential Decisions on Language Model Updates",
       venue: "Preprint, 2026",
