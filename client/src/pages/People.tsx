@@ -119,6 +119,7 @@ export default function People() {
       role: "PhD Student",
       photo: "/assets/mingyuan-xu.jpg",
       publications: [
+        memberPublication("Structural Analysis of Object-Valued Time Series"),
         memberPublication("Human-Anchored Inference for Ranking New Models with Large Language Model Judges"),
         memberPublication("Learning Sequential Decisions from Multiple Sources via Group-Robust Markov Decision Processes"),
         memberPublication("A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth"),
@@ -146,6 +147,7 @@ export default function People() {
       role: "PhD Student",
       photo: "/assets/rundong-huang.jpg",
       publications: [
+        memberPublication("Structural Analysis of Object-Valued Time Series"),
         memberPublication("Personalizing Large Language Model Agents with Small Policy Models"),
       ]
     },
@@ -231,7 +233,10 @@ export default function People() {
       period: "2026--",
       institution: "Duke-NUS Medical School",
       role: "PhD Student",
-      photo: "/assets/chaoqi-wu.jpg"
+      photo: "/assets/chaoqi-wu.jpg",
+      publications: [
+        memberPublication("Change-point detection with multiple similarity graphs"),
+      ]
     },
     {
       name: "Longtian Shi",
