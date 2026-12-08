@@ -355,6 +355,7 @@ export default function People() {
       role: "Visiting PhD Student",
       photo: "/assets/guojun-zhu.jpg",
       publications: [
+        memberPublication("Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems"),
         memberPublication("AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"),
         memberPublication("Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts"),
         memberPublication("Pattern-Calibrated Multimodal Prediction under Blockwise Missingness"),
