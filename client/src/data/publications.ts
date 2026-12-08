@@ -28,6 +28,19 @@ export const publications: Publication[] = [
     {
       category: "methodology",
       type: "preprint",
+      authors: "Guojun Zhu*, Zhi Zhang*, Xinyou Chen*, Doudou Zhou#",
+      title: "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
+      venue: "Preprint, 2026",
+      topics: ["ai-llm"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.10746" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.10746" },
+        { label: "Code", url: "https://github.com/zgj19stat/whoa" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
       authors: "Chaoqi Wu, Zexi Cai, Hao Chen, Doudou Zhou#",
       title: "Change-point detection with multiple similarity graphs",
       venue: "Preprint, 2026",
