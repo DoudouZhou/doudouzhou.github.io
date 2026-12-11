@@ -46,6 +46,11 @@ export const selectedPublications: SelectedPublication[] = homepagePublicationTi
 
 export const newsItems: NewsItem[] = [
   {
+    date: "Dec 2026",
+    content: "Our paper \"Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts\" is now online in the Journal of Clinical Epidemiology.",
+    link: { label: "Publications", href: "/publications" },
+  },
+  {
     date: "Nov 2026",
     content: "New preprint on arXiv: \"Optimal Labelling Designs for Sequential Decisions on Language Model Updates.\"",
   },

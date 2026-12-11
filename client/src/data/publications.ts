@@ -211,15 +211,6 @@ export const publications: Publication[] = [
       links: [{ label: "arXiv", url: "https://arxiv.org/abs/2607.01821" }]
     },
     {
-      category: "applications",
-      type: "preprint",
-      authors: "Junhan Yu, Yurui Chen, Juan Delgado-SanMartin, Dennis Wang, Hong Pan, Doudou Zhou",
-      title: "Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts",
-      venue: "Preprint, 2026",
-      topics: ["ehr-biomedical", "federated-transfer"],
-      links: [{ label: "arXiv", url: "https://arxiv.org/abs/2605.15633" }]
-    },
-    {
       category: "methodology",
       type: "preprint",
       authors: "Yuming Zhang, Congyuan Duan, Dong Xia, Doudou Zhou#, Tianxi Cai#",
@@ -618,6 +609,18 @@ export const publications: Publication[] = [
       ]
     },
     // Published - Applications
+    {
+      category: "applications",
+      type: "published",
+      authors: "Junhan Yu, Yurui Chen, Juan Delgado-SanMartin, Dennis Wang, Hong Pan, Doudou Zhou",
+      title: "Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts",
+      venue: "Journal of Clinical Epidemiology, Article 112618, 2026",
+      topics: ["ehr-biomedical", "federated-transfer"],
+      links: [
+        { label: "Paper", url: "https://www.jclinepi.com/article/S0895-4356(26)00494-4/abstract" },
+        { label: "arXiv", url: "https://arxiv.org/abs/2605.15633" }
+      ]
+    },
     {
       category: "applications",
       type: "published",
