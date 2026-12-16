@@ -1,5 +1,5 @@
 export type PublicationCategory = "methodology" | "applications";
-export type PublicationType = "preprint" | "published";
+export type PublicationType = "preprint" | "in-press" | "published";
 export type PublicationTopic =
   | "inference-testing"
   | "ai-llm"
@@ -329,10 +329,10 @@ export const publications: Publication[] = [
     },
     {
       category: "methodology",
-      type: "preprint",
+      type: "in-press",
       authors: "Zexi Cai, Wenbo Fei, Doudou Zhou#",
       title: "MATES: Multi-view Aggregated Two-Sample Test",
-      venue: "Preprint, 2024",
+      venue: "Journal of the American Statistical Association",
       topics: ["inference-testing", "multimodal-representation"],
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2412.16684" },
@@ -787,6 +787,7 @@ export const homepagePublicationTitles: string[] = [
   "A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth",
   "Contrastive Learning on Multimodal Analysis of Electronic Health Records",
   "Asymptotic Distribution-Free Change-Point Detection for Modern Data Based on a New Ranking Scheme",
+  "MATES: Multi-view Aggregated Two-Sample Test",
   "Doubly Robust Evaluation of Receiver Operating Characteristic under Covariate Shift with High Dimensional Features",
   "Federated Offline Reinforcement Learning",
   "Multi-source Learning via Completion of Block-wise Overlapping Noisy Matrices",
@@ -819,6 +820,7 @@ export const publicationTopicLabels: Record<PublicationTopic, string> = {
 
 export const publicationTypeLabels: Record<PublicationType, string> = {
   preprint: "Preprint",
+  "in-press": "In press",
   published: "Published",
 };
 

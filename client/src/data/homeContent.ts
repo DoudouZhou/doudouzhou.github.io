@@ -35,7 +35,7 @@ export const selectedPublications: SelectedPublication[] = homepagePublicationTi
 
     return {
       venue: getPublicationShortVenue(pub),
-      year: getPublicationYearLabel(pub),
+      year: pub.type === "in-press" ? "In press" : getPublicationYearLabel(pub),
       title: pub.title,
       authors: pub.authors,
       journal: cleanVenue(pub),
@@ -57,6 +57,11 @@ export const newsItems: NewsItem[] = [
   {
     date: "Nov 2026",
     content: "New preprints on arXiv: \"Prediction with Foundation Models under Deployment Budgets\" and \"Learning to Act with World Models by Valuing What Comes Next.\"",
+  },
+  {
+    date: "Nov 2026",
+    content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" was accepted by the Journal of the American Statistical Association.",
+    link: { label: "arXiv", href: "https://arxiv.org/abs/2412.16684" },
   },
   {
     date: "Nov 2026",

@@ -84,6 +84,7 @@ export default function Publications() {
     () => ({
       all: publications.length,
       published: publications.filter((pub) => pub.type === "published").length,
+      inPress: publications.filter((pub) => pub.type === "in-press").length,
       preprint: publications.filter((pub) => pub.type === "preprint").length,
     }),
     []
@@ -123,6 +124,7 @@ export default function Publications() {
       })
       .sort(
         (a, b) =>
+          Number(b.type === "in-press") - Number(a.type === "in-press") ||
           getPublicationSortKey(b) - getPublicationSortKey(a) ||
           a.title.localeCompare(b.title)
       );
@@ -130,7 +132,7 @@ export default function Publications() {
 
   const groupedPublications = useMemo(() => {
     return filteredPublications.reduce<Record<string, Publication[]>>((groups, pub) => {
-      const groupKey = pub.type === "preprint" ? "Preprints" : getPublicationYearLabel(pub);
+      const groupKey = pub.type === "preprint" ? "Preprints" : pub.type === "in-press" ? "In press" : getPublicationYearLabel(pub);
       const safeKey = groupKey || "Other";
       groups[safeKey] = groups[safeKey] ?? [];
       groups[safeKey].push(pub);
@@ -140,6 +142,8 @@ export default function Publications() {
 
   const groupOrder = useMemo(() => {
     return Object.keys(groupedPublications).sort((a, b) => {
+      if (a === "In press") return -1;
+      if (b === "In press") return 1;
       if (a === "Preprints") return -1;
       if (b === "Preprints") return 1;
       return Number.parseInt(b, 10) - Number.parseInt(a, 10);
@@ -149,6 +153,7 @@ export default function Publications() {
   const statusOptions: Array<{ value: StatusFilter; label: string; count: number }> = [
     { value: "all", label: "All", count: stats.all },
     { value: "published", label: "Published", count: stats.published },
+    { value: "in-press", label: "In press", count: stats.inPress },
     { value: "preprint", label: "Preprints", count: stats.preprint },
   ];
 
@@ -176,7 +181,7 @@ export default function Publications() {
           </p>
         </div>
 
-        <div className="mx-auto mb-8 grid max-w-5xl gap-3 sm:grid-cols-3">
+        <div className="mx-auto mb-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4">
           <Card className="p-4">
             <p className="text-sm text-muted-foreground">Total</p>
             <p className="mt-1 text-2xl font-bold">{stats.all}</p>
@@ -184,6 +189,10 @@ export default function Publications() {
           <Card className="p-4">
             <p className="text-sm text-muted-foreground">Published</p>
             <p className="mt-1 text-2xl font-bold">{stats.published}</p>
+          </Card>
+          <Card className="p-4">
+            <p className="text-sm text-muted-foreground">In press</p>
+            <p className="mt-1 text-2xl font-bold">{stats.inPress}</p>
           </Card>
           <Card className="p-4">
             <p className="text-sm text-muted-foreground">Preprints</p>
