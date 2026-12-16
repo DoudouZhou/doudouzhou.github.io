@@ -61,7 +61,7 @@ export const newsItems: NewsItem[] = [
   {
     date: "Nov 2026",
     content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" was accepted by the Journal of the American Statistical Association.",
-    link: { label: "arXiv", href: "https://arxiv.org/abs/2412.16684" },
+    link: { label: "Earlier arXiv version", href: "https://arxiv.org/abs/2412.16684" },
   },
   {
     date: "Nov 2026",
