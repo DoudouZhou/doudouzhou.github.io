@@ -1,5 +1,5 @@
 export type PublicationCategory = "methodology" | "applications";
-export type PublicationType = "preprint" | "in-press" | "published";
+export type PublicationType = "preprint" | "accepted" | "in-press" | "published";
 export type PublicationTopic =
   | "inference-testing"
   | "ai-llm"
@@ -161,10 +161,10 @@ export const publications: Publication[] = [
     },
     {
       category: "methodology",
-      type: "preprint",
+      type: "accepted",
       authors: "Guojun Zhu, Xunheng Huang, Peng Yin, Jiahui Xie, Sanguo Zhang, Doudou Zhou",
       title: "Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts",
-      venue: "Preprint, 2026",
+      venue: "International Conference on Learning Representations (ICLR), 2027",
       topics: ["ai-llm", "inference-testing"],
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2609.18366" },
@@ -820,6 +820,7 @@ export const publicationTopicLabels: Record<PublicationTopic, string> = {
 
 export const publicationTypeLabels: Record<PublicationType, string> = {
   preprint: "Preprint",
+  accepted: "Accepted",
   "in-press": "In press",
   published: "Published",
 };

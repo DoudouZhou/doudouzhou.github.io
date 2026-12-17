@@ -47,6 +47,11 @@ export const selectedPublications: SelectedPublication[] = homepagePublicationTi
 export const newsItems: NewsItem[] = [
   {
     date: "Dec 2026",
+    content: "Our paper \"Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts\" was accepted at ICLR 2027.",
+    link: { label: "arXiv", href: "https://arxiv.org/abs/2609.18366" },
+  },
+  {
+    date: "Dec 2026",
     content: "Our paper \"Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts\" is now online in the Journal of Clinical Epidemiology.",
     link: { label: "Publications", href: "/publications" },
   },

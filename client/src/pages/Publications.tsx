@@ -84,6 +84,7 @@ export default function Publications() {
     () => ({
       all: publications.length,
       published: publications.filter((pub) => pub.type === "published").length,
+      accepted: publications.filter((pub) => pub.type === "accepted").length,
       inPress: publications.filter((pub) => pub.type === "in-press").length,
       preprint: publications.filter((pub) => pub.type === "preprint").length,
     }),
@@ -153,6 +154,7 @@ export default function Publications() {
   const statusOptions: Array<{ value: StatusFilter; label: string; count: number }> = [
     { value: "all", label: "All", count: stats.all },
     { value: "published", label: "Published", count: stats.published },
+    { value: "accepted", label: "Accepted", count: stats.accepted },
     { value: "in-press", label: "In press", count: stats.inPress },
     { value: "preprint", label: "Preprints", count: stats.preprint },
   ];
@@ -191,8 +193,8 @@ export default function Publications() {
             <p className="mt-1 text-2xl font-bold">{stats.published}</p>
           </Card>
           <Card className="p-4">
-            <p className="text-sm text-muted-foreground">In press</p>
-            <p className="mt-1 text-2xl font-bold">{stats.inPress}</p>
+            <p className="text-sm text-muted-foreground">Accepted / In press</p>
+            <p className="mt-1 text-2xl font-bold">{stats.accepted + stats.inPress}</p>
           </Card>
           <Card className="p-4">
             <p className="text-sm text-muted-foreground">Preprints</p>
