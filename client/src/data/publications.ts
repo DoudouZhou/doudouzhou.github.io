@@ -329,12 +329,13 @@ export const publications: Publication[] = [
     },
     {
       category: "methodology",
-      type: "in-press",
+      type: "published",
       authors: "Zexi Cai, Wenbo Fei, Mingshuo Liu, Doudou Zhou#",
       title: "MATES: Multi-view Aggregated Two-Sample Test",
-      venue: "Journal of the American Statistical Association",
+      venue: "Journal of the American Statistical Association, 2026",
       topics: ["inference-testing", "multimodal-representation"],
       links: [
+        { label: "Paper", url: "https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2776109" },
         { label: "Earlier arXiv version", url: "https://arxiv.org/abs/2412.16684" },
         { label: "R package", url: "https://cran.r-project.org/web/packages/MATES/index.html" }
       ]

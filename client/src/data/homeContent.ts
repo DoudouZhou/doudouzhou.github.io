@@ -47,6 +47,11 @@ export const selectedPublications: SelectedPublication[] = homepagePublicationTi
 export const newsItems: NewsItem[] = [
   {
     date: "Dec 2026",
+    content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" is now online in the Journal of the American Statistical Association.",
+    link: { label: "JASA", href: "https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2776109" },
+  },
+  {
+    date: "Dec 2026",
     content: "Our paper \"Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts\" was accepted at ICLR 2027.",
     link: { label: "arXiv", href: "https://arxiv.org/abs/2609.18366" },
   },
@@ -62,11 +67,6 @@ export const newsItems: NewsItem[] = [
   {
     date: "Nov 2026",
     content: "New preprints on arXiv: \"Prediction with Foundation Models under Deployment Budgets\" and \"Learning to Act with World Models by Valuing What Comes Next.\"",
-  },
-  {
-    date: "Nov 2026",
-    content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" was accepted by the Journal of the American Statistical Association.",
-    link: { label: "Earlier arXiv version", href: "https://arxiv.org/abs/2412.16684" },
   },
   {
     date: "Nov 2026",
