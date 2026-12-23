@@ -28,6 +28,18 @@ export const publications: Publication[] = [
     {
       category: "methodology",
       type: "preprint",
+      authors: "Lingfeng Lyu*, Jiahui Xie*, Zitong Han, Mingshuo Liu, Siqi Li, Doudou Zhou#",
+      title: "GOAL: Cost-aware Generated-Output Acquisition with Local Gating for M-Estimation",
+      venue: "Preprint, 2026",
+      topics: ["inference-testing", "ai-llm"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.34394" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.34394" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
       authors: "Guojun Zhu*, Zhi Zhang*, Xinyou Chen*, Doudou Zhou#",
       title: "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
       venue: "Preprint, 2026",
