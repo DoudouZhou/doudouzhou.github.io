@@ -183,7 +183,7 @@ export default function People() {
       role: "Research Fellow",
       photo: "/assets/jiahui-xie.jpg",
       publications: [
-        memberPublication("Optimal Labelling Designs for Sequential Decisions on Language Model Updates"),
+        memberPublication("GOAL: Cost-aware Generated-Output Acquisition with Local Gating for M-Estimation"),        memberPublication("Optimal Labelling Designs for Sequential Decisions on Language Model Updates"),
         memberPublication("Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts"),
       ]
     },
@@ -342,7 +342,7 @@ export default function People() {
       role: "Visitor",
       photo: "/assets/lingfeng-lv.jpg",
       publications: [
-        memberPublication("Simultaneous Inference for Centre-Outward Rankings of Random Objects"),
+        memberPublication("GOAL: Cost-aware Generated-Output Acquisition with Local Gating for M-Estimation"),        memberPublication("Simultaneous Inference for Centre-Outward Rankings of Random Objects"),
         memberPublication("Conditional Evaluation of Language Models with Cheap Auxiliary Signals"),
         memberPublication("Preference-based Centrality and Ranking in General Metric Spaces"),
       ]
