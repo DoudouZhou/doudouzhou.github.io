@@ -28,6 +28,17 @@ export const publications: Publication[] = [
     {
       category: "methodology",
       type: "preprint",
+      authors: "Kejian Zhang, Zhi Zhang, Guojun Zhu, Doudou Zhou",
+      title: "TESSERA: Thrifty Evaluation of Scaled-up Multi-Agent Systems via Estimated Responses of Agents",
+      venue: "Preprint, 2026",
+      topics: ["ai-llm"],
+      links: [
+        { label: "Zenodo", url: "https://zenodo.org/records/25756305" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
       authors: "Lingfeng Lyu*, Jiahui Xie*, Zitong Han, Mingshuo Liu, Siqi Li, Doudou Zhou#",
       title: "GOAL: Cost-aware Generated-Output Acquisition with Local Gating for M-Estimation",
       venue: "Preprint, 2026",
