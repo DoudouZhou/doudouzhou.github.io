@@ -133,6 +133,7 @@ export default function People() {
       role: "PhD Student",
       photo: "/assets/kejian-zhang.jpg",
       publications: [
+        memberPublication("TESSERA: Thrifty Evaluation of Scaled-up Multi-Agent Systems via Estimated Responses of Agents"),
         memberPublication("AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"),
         memberPublication("Pattern-Calibrated Multimodal Prediction under Blockwise Missingness"),
         memberPublication("Two-sample Testing with Block-wise Missingness in Multi-source Data"),
@@ -355,6 +356,7 @@ export default function People() {
       role: "Visiting PhD Student",
       photo: "/assets/guojun-zhu.jpg",
       publications: [
+        memberPublication("TESSERA: Thrifty Evaluation of Scaled-up Multi-Agent Systems via Estimated Responses of Agents"),
         memberPublication("Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems"),
         memberPublication("AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"),
         memberPublication("Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts"),
