@@ -46,6 +46,11 @@ export const selectedPublications: SelectedPublication[] = homepagePublicationTi
 
 export const newsItems: NewsItem[] = [
   {
+    date: "Jan 2027",
+    content: "New preprint on arXiv: \"Dimension Reduction When the Type of Signal Is Unknown.\" It introduces PLACE, a foundation model for dimension reduction, which you can run on your own data in the browser.",
+    link: { label: "Demo", href: "https://doudouzhou.github.io/place/" },
+  },
+  {
     date: "Dec 2026",
     content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" is now online in the Journal of the American Statistical Association.",
     link: { label: "JASA", href: "https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2776109" },

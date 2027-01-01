@@ -16,6 +16,7 @@ import { CONTACT_EMAIL, NUS_STATS_FACULTY_URL } from "@/siteData";
 const recentNewsItems = newsItems.slice(0, 6);
 const researchTags = [
   "Statistical AI",
+  "Foundation Models",
   "LLM Evaluation",
   "Agentic AI",
   "Multimodal EHR",
@@ -263,9 +264,21 @@ export default function Home() {
                       {item.link && (
                         <>
                           {" "}
-                          <Link href={item.link.href} className="text-primary underline underline-offset-4">
-                            {item.link.label}
-                          </Link>.
+                          {item.link.href.startsWith("http") ? (
+                            <a
+                              href={item.link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-primary underline underline-offset-4"
+                            >
+                              {item.link.label}
+                            </a>
+                          ) : (
+                            <Link href={item.link.href} className="text-primary underline underline-offset-4">
+                              {item.link.label}
+                            </Link>
+                          )}
+                          .
                         </>
                       )}
                     </p>

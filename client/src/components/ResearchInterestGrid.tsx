@@ -4,6 +4,7 @@ import { RESEARCH_INTEREST_DETAILS } from "@/siteData";
 import {
   Activity,
   Bot,
+  Boxes,
   Brain,
   Database,
   GitBranch,
@@ -14,6 +15,7 @@ import {
 
 const interestIcons: LucideIcon[] = [
   Brain,
+  Boxes,
   Activity,
   Bot,
   Layers,

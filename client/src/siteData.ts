@@ -8,6 +8,11 @@ export const RESEARCH_INTEREST_DETAILS = [
     tags: ["Inference", "Uncertainty", "Theory"],
   },
   {
+    title: "Foundation Models for Statistical Inference",
+    description: "Pretrained models for estimation, testing, and dimension reduction of new data sets.",
+    tags: ["Pretrained Models", "Testing", "Dimension Reduction"],
+  },
+  {
     title: "Machine Learning",
     description: "Robust learning methods for modern scientific and clinical data.",
     tags: ["Robustness", "Prediction", "Generalization"],

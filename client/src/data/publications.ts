@@ -2,6 +2,7 @@ export type PublicationCategory = "methodology" | "applications";
 export type PublicationType = "preprint" | "accepted" | "in-press" | "published";
 export type PublicationTopic =
   | "inference-testing"
+  | "foundation-models"
   | "ai-llm"
   | "multimodal-representation"
   | "ehr-biomedical"
@@ -25,6 +26,20 @@ export type Publication = {
 };
 
 export const publications: Publication[] = [
+    {
+      category: "methodology",
+      type: "preprint",
+      authors: "Doudou Zhou",
+      title: "Dimension Reduction When the Type of Signal Is Unknown",
+      venue: "Preprint, 2026",
+      topics: ["foundation-models", "multimodal-representation"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.48748" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.48748" },
+        { label: "Code", url: "https://github.com/DoudouZhou/place" },
+        { label: "Demo", url: "https://doudouzhou.github.io/place/" }
+      ]
+    },
     {
       category: "methodology",
       type: "preprint",
@@ -103,7 +118,7 @@ export const publications: Publication[] = [
       authors: "Zhaohui Xu, Xiaofei Xu, Doudou Zhou#",
       title: "Prediction with Foundation Models under Deployment Budgets",
       venue: "Preprint, 2026",
-      topics: ["ai-llm", "rl-sequential"],
+      topics: ["foundation-models", "ai-llm", "rl-sequential"],
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2611.12466" },
         { label: "PDF", url: "https://arxiv.org/pdf/2611.12466" }
@@ -806,6 +821,7 @@ export const publications: Publication[] = [
   ];
 
 export const homepagePublicationTitles: string[] = [
+  "Dimension Reduction When the Type of Signal Is Unknown",
   "Domain Adaptation Targeting Heterogeneous and Imbalanced Subgroups",
   "Representation learning to advance multi-institutional studies with electronic health record data from US and France",
   "A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth",
@@ -824,6 +840,7 @@ export const publicationCategoryLabels: Record<PublicationCategory, string> = {
 
 export const publicationTopicOrder: PublicationTopic[] = [
   "inference-testing",
+  "foundation-models",
   "ai-llm",
   "multimodal-representation",
   "ehr-biomedical",
@@ -834,6 +851,7 @@ export const publicationTopicOrder: PublicationTopic[] = [
 
 export const publicationTopicLabels: Record<PublicationTopic, string> = {
   "inference-testing": "Inference & Testing",
+  "foundation-models": "Foundation Models",
   "ai-llm": "AI / LLM Systems",
   "multimodal-representation": "Multimodal & Representation",
   "ehr-biomedical": "EHR & Biomedical Data",

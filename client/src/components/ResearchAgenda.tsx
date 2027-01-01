@@ -2,6 +2,7 @@ import { Badge } from "@/components/ui/badge";
 import { RESEARCH_INTEREST_DETAILS } from "@/siteData";
 import {
   Bot,
+  Boxes,
   Brain,
   GitBranch,
   Layers,
@@ -30,6 +31,7 @@ const agendaPillars: AgendaPillar[] = [
     accent: "border-primary/25 bg-primary/10 text-primary",
     interests: [
       "Statistical Foundations of AI",
+      "Foundation Models for Statistical Inference",
       "Machine Learning",
       "High-Dimensional and Non-Euclidean Data Analysis",
     ],
@@ -61,6 +63,11 @@ const agendaPillars: AgendaPillar[] = [
 ];
 
 const methodHighlights = [
+  {
+    label: "Foundation models",
+    detail: "Pretrained models that estimate, test, and visualize new data sets without tuning parameters.",
+    icon: Boxes,
+  },
   {
     label: "AI evaluation",
     detail: "Ranking, uncertainty, and ground-truth-light evaluation for LLM and agentic systems.",

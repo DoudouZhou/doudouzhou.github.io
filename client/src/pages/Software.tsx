@@ -10,6 +10,17 @@ import { Github, ExternalLink, Package } from "lucide-react";
 export default function Software() {
   const software = [
     {
+      name: "PLACE",
+      description: "A foundation model for dimension reduction. It returns coordinates, a visualization, and the number of dimensions without tuning parameters.",
+      type: "Python Package + Web App",
+      links: [
+        { label: "GitHub", url: "https://github.com/DoudouZhou/place", icon: Github },
+        { label: "Demo", url: "https://doudouzhou.github.io/place/", icon: ExternalLink },
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.48748", icon: ExternalLink }
+      ],
+      tags: ["Foundation Model", "Dimension Reduction", "Data Visualization"]
+    },
+    {
       name: "GAME",
       description: "Tools for representation learning to advance multi-institutional studies with electronic health record data.",
       type: "Code + Web App",
