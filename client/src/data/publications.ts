@@ -43,6 +43,18 @@ export const publications: Publication[] = [
     {
       category: "methodology",
       type: "preprint",
+      authors: "Guojun Zhu, Chaoqi Wu, Mingshuo Liu, Zexi Cai#, Doudou Zhou#",
+      title: "A Foundation Model for Two-Sample Testing",
+      venue: "Preprint, 2026",
+      topics: ["inference-testing", "foundation-models"],
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.50175" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.50175" }
+      ]
+    },
+    {
+      category: "methodology",
+      type: "preprint",
       authors: "Kejian Zhang, Zhi Zhang, Guojun Zhu, Doudou Zhou",
       title: "TESSERA: Thrifty Evaluation of Scaled-up Multi-Agent Systems via Estimated Responses of Agents",
       venue: "Preprint, 2026",
@@ -822,6 +834,7 @@ export const publications: Publication[] = [
 
 export const homepagePublicationTitles: string[] = [
   "Dimension Reduction When the Type of Signal Is Unknown",
+  "A Foundation Model for Two-Sample Testing",
   "Domain Adaptation Targeting Heterogeneous and Imbalanced Subgroups",
   "Representation learning to advance multi-institutional studies with electronic health record data from US and France",
   "A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth",

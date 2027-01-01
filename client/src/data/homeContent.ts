@@ -52,6 +52,11 @@ export const newsItems: NewsItem[] = [
   },
   {
     date: "Dec 2026",
+    content: "New preprint on arXiv: \"A Foundation Model for Two-Sample Testing.\" It introduces TWINS, a pretrained model that tests whether two samples have the same distribution and shows how they differ.",
+    link: { label: "arXiv", href: "https://arxiv.org/abs/2612.50175" },
+  },
+  {
+    date: "Dec 2026",
     content: "Our paper \"MATES: Multi-view Aggregated Two-Sample Test\" is now online in the Journal of the American Statistical Association.",
     link: { label: "JASA", href: "https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2776109" },
   },

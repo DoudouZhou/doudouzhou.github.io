@@ -236,6 +236,7 @@ export default function People() {
       role: "PhD Student",
       photo: "/assets/chaoqi-wu.jpg",
       publications: [
+        memberPublication("A Foundation Model for Two-Sample Testing"),
         memberPublication("Change-point detection with multiple similarity graphs"),
       ]
     },
@@ -356,6 +357,7 @@ export default function People() {
       role: "Visiting PhD Student",
       photo: "/assets/guojun-zhu.jpg",
       publications: [
+        memberPublication("A Foundation Model for Two-Sample Testing"),
         memberPublication("TESSERA: Thrifty Evaluation of Scaled-up Multi-Agent Systems via Estimated Responses of Agents"),
         memberPublication("Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems"),
         memberPublication("AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"),
